@@ -14,7 +14,7 @@ O Game Box consiste em um catálogo de jogos para a comunidade gamer, servindo c
 - [Gustavo Knorre](https://github.com/GKnorre)
 - [Gustavo Santana](https://github.com/tec-guga)
 - [Kevin Lee](https://github.com/kevinnleee)
-- [Rafael Nascimento](https://github.com/tec-Rafael)
+- [Rafael Nascimento](https://github.com/rafarofas)
 - [Ricardo D'Ávila](https://github.com/tec-ricardo)
 - [Pedro Veiga](https://github.com/pedro-veiga18)
 
